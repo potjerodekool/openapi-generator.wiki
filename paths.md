@@ -1,4 +1,4 @@
-Pathslocation and package structure
+# Pathslocation and package structure
 
 Paths must be located in the paths directory relative to the main openapi file:
 
