@@ -1,1 +1,1 @@
-Welcome to the openapi-generator wiki!
+Code generation for Springboot based from open api
