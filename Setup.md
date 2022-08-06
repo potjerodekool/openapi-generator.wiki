@@ -17,7 +17,7 @@ Add the plugin to the build section in your pom and specify were your openapi fi
           </goals>
           <configuration>
             <openApiFile>openapi/spec.yaml</openApiFile>
-            <configPackageName>com.github.potjerodekool.demo.config</configPackageName>
+            <configPackageName>io.github.potjerodekool.demo.config</configPackageName>
           </configuration>
         </execution>
       </executions>
