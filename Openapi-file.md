@@ -18,3 +18,30 @@ components:
 security:
   - bearerAuth: []
 ```
+
+Based on the main openapi file an configuration class is generated
+
+```
+@Configuration
+public class OpenApiConfiguration {
+
+    @Bean
+    public OpenAPI api() {
+        return new OpenAPI().info(new Info()
+                     .title("Swagger Petstore")
+                     .version("1.0.0")
+                     .license(new License()
+                       .name("MIT"))
+                       .contact(new Contact()
+                         .extensions(Map.ofEntries())))
+                     .components(new Components()
+                       .addSecuritySchemes("bearerAuth", 
+                         new SecurityScheme()
+                           .name("bearerAuth")
+                           .type(Type.HTTP)
+                           .scheme("bearer")
+                           .bearerFormat("JWT")))
+                     .addSecurityItem(new SecurityRequirement().addList("bearerAuth"));
+    }
+}
+```
