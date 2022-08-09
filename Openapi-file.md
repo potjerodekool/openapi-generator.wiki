@@ -1,4 +1,4 @@
-Multiple openapi files are used to descripe an api. There is a main api file which may contain things like info, servers, security.
+The main api file which may contain things like info, servers, security.
 The paths and schemas are placed in separate files.
 
 ```openapi: "3.0.0"
